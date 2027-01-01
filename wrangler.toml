@@ -1,0 +1,12 @@
+name = "games"
+main = "server.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+GOOGLE_CLIENT_ID = "72141125408-hhhpt6be0rb80drqs5s02foqgalfb6r6.apps.googleusercontent.com"
+SITE_URL = "https://games.armdevs-com.workers.dev"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "blockcraft_db"
+database_id = "6b3a37ec-6068-4155-97dc-e235c66473af"
